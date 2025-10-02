@@ -66,7 +66,7 @@
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/turma-html-knd.git
+   git clone https://github.com/marcoexpedito/projeto-ebook
    ```
 2. Acesse o conteúdo na pasta `output/`.  
 3. Abra o PDF para estudar os seletores HTML.  
