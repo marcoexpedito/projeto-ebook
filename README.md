@@ -58,7 +58,7 @@
 - Imagens geradas → pasta `assets/`  
 - Ebook final em PDF → pasta `output/`  
 
-📕 [Clique aqui para ler o Ebook](output/ebook-html-knd.pdf)
+📕 [Clique aqui para ler o Ebook](output/Turma_HTML_A_Liga_do_Bairro_KND.pdf)
 
 ---
 
